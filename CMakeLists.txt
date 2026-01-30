@@ -16,6 +16,7 @@ find_package(rclpy REQUIRED)
 install(
   PROGRAMS
     launch/pose_manager_node.py
+    launch/paper_weight_serial.py
   DESTINATION lib/${PROJECT_NAME}
 )
 
@@ -25,6 +26,7 @@ install(
   DESTINATION share/${PROJECT_NAME}/launch
   FILES_MATCHING PATTERN "*.py"
   PATTERN "pose_manager_node.py" EXCLUDE
+  PATTERN "paper_weight_serial.py" EXCLUDE
 )
 
 # INSTALL CONFIG
@@ -38,6 +40,7 @@ install(
     launch/pose_manager_node.py
     launch/joystick_pose.py
     launch/paper_serial_filter.py
+    launch/paper_weight_serial.py
   DESTINATION lib/${PROJECT_NAME}
 )
 
